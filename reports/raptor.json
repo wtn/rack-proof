@@ -2114,7 +2114,7 @@
     "HTTP-ERROR-RESPONSE-EXPLANATION": 562,
     "HTTP-RESPONSE-VERSION": 266,
     "HTTP-PERSISTENT-CONNECTIONS": 50,
-    "HTTP-LINGERING-CLOSE": 2,
+    "HTTP-LINGERING-CLOSE": 1,
     "HTTP-1.0-REQUEST-LINE-TOLERANT": 1,
     "HTTP-1.0-POST-CONTENT-LENGTH": 1,
     "HTTP-1.0-BODY-CONTENT-LENGTH": 1,
@@ -2697,8 +2697,7 @@
       "http11/one-leading-empty-line"
     ],
     "HTTP-LINGERING-CLOSE": [
-      "connection/error-with-unread-octets",
-      "generated/20261202/260"
+      "connection/error-with-unread-octets"
     ],
     "HTTP-METHOD-NOT-IMPLEMENTED": [
       "http11/connect-ipv6"
@@ -3117,7 +3116,7 @@
       "HTTP-1.0-REQUEST-LINE-TOLERANT": 1,
       "HTTP-ERROR-RESPONSE-EXPLANATION": 557,
       "HTTP-LEADING-EMPTY-LINE": 2,
-      "HTTP-LINGERING-CLOSE": 2,
+      "HTTP-LINGERING-CLOSE": 1,
       "HTTP-METHOD-NOT-IMPLEMENTED": 1,
       "HTTP-PERSISTENT-CONNECTIONS": 50,
       "HTTP-REQUEST-TARGET-INVALID": 7,

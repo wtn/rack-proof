@@ -136,7 +136,7 @@ These are "should"-level requirements. They do not affect a server's result.
 | [`HTTP-1.0-POST-CONTENT-LENGTH`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc1945.md#83-post) | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
 | [`HTTP-1.0-REQUEST-LINE-TOLERANT`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc1945.md#b-tolerant-applications) | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 |
 | [`HTTP-CHUNKED-PARAMETERS`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9112.md#71-chunked-transfer-coding) | 0 | 15 | 15 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [`HTTP-CLIENT-CLOSE-HONORED`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9112.md#95-failures-and-timeouts) | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| [`HTTP-CLIENT-CLOSE-HONORED`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9112.md#95-failures-and-timeouts) | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
 | [`HTTP-CLOSE-ANNOUNCED`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#1011-expect) | 25 | 19 | 0 | 0 | 0 | 2 | 7 | 0 | 0 |
 | [`HTTP-COMPRESSION-CODING-PARAMS`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9112.md#72-transfer-codings-for-compression) | 0 | 2 | 2 | 0 | 2 | 0 | 2 | 0 | 0 |
 | [`HTTP-CONNECTION-CLOSE-ANNOUNCED`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9112.md#96-tear-down) | 0 | 21 | 1 | 0 | 3 | 2 | 4 | 2 | 0 |
@@ -144,7 +144,7 @@ These are "should"-level requirements. They do not affect a server's result.
 | [`HTTP-ERROR-RESPONSE-EXPLANATION`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#155-client-error-4xx) | 528 | 0 | 374 | 557 | 405 | 10 | 282 | 0 | 0 |
 | [`HTTP-HEAD-SAME-FIELDS`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#932-head) | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [`HTTP-LEADING-EMPTY-LINE`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9112.md#22-message-parsing) | 2 | 2 | 2 | 2 | 0 | 0 | 0 | 0 | 0 |
-| [`HTTP-LINGERING-CLOSE`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc1945.md#94-client-error-4xx) | 1 | 1 | 0 | 2 | 1 | 2 | 0 | 0 | 4 |
+| [`HTTP-LINGERING-CLOSE`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc1945.md#94-client-error-4xx) | 1 | 1 | 0 | 1 | 1 | 2 | 0 | 0 | 3 |
 | [`HTTP-MALFORMED-CLOSE`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9112.md#22-message-parsing) | 93 | 29 | 4 | 0 | 0 | 36 | 37 | 27 | 0 |
 | [`HTTP-METHOD-NOT-IMPLEMENTED`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#91-overview) | 9 | 9 | 8 | 1 | 0 | 0 | 0 | 0 | 0 |
 | [`HTTP-PERSISTENT-CONNECTIONS`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9112.md#93-persistence) | 29 | 30 | 133 | 50 | 7 | 5 | 15 | 2 | 2 |
