@@ -1,7 +1,7 @@
 {
   "rack_proof_version": "1.0.0",
   "commit": "e676d500a6571b759aa7ff3e8b7bc8b016b50aa2",
-  "generated_at": "2026-12-28T16:47:17Z",
+  "generated_at": "2026-12-29T15:08:32Z",
   "seed": 20261202,
   "servers": [
     {
@@ -225,7 +225,7 @@
           "category": "rack"
         },
         "RACK-RESPONSE-DELIVERED": {
-          "count": 26,
+          "count": 27,
           "category": "rack"
         },
         "RACK-RESPONSE-FINISHED-ERROR": {
@@ -1791,8 +1791,7 @@
       "recommended": {
         "HTTP-1.0-BODY-CONTENT-LENGTH": 1,
         "HTTP-1.0-POST-CONTENT-LENGTH": 1,
-        "HTTP-CLIENT-CLOSE-HONORED": 1,
-        "HTTP-LINGERING-CLOSE": 3,
+        "HTTP-LINGERING-CLOSE": 2,
         "HTTP-PERSISTENT-CONNECTIONS": 2,
         "HTTP-REQUEST-TARGET-INVALID": 22,
         "HTTP-RESPONSE-CONTENT-TYPE": 403,
@@ -2977,7 +2976,7 @@
       "category": "rack",
       "doc_url": "https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/rack/SPEC.md#the-response",
       "counts": {
-        "puma": 26,
+        "puma": 27,
         "falcon": 101,
         "pitchfork": 22,
         "raptor": 0,
@@ -3402,7 +3401,7 @@
         "go": 0,
         "hyper": 0,
         "nginx": 0,
-        "verilith": 1
+        "verilith": 0
       }
     },
     "HTTP-CLOSE-ANNOUNCED": {
@@ -3514,7 +3513,7 @@
         "go": 2,
         "hyper": 0,
         "nginx": 0,
-        "verilith": 3
+        "verilith": 2
       }
     },
     "HTTP-MALFORMED-CLOSE": {

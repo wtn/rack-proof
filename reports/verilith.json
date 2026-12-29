@@ -2426,15 +2426,14 @@
   ],
   "recommendations": {
     "HTTP-RESPONSE-CONTENT-TYPE": 408,
-    "HTTP-LINGERING-CLOSE": 3,
     "HTTP-PERSISTENT-CONNECTIONS": 2,
+    "HTTP-LINGERING-CLOSE": 2,
     "HTTP-1.0-POST-CONTENT-LENGTH": 1,
     "HTTP-1.0-BODY-CONTENT-LENGTH": 1,
     "HTTP-TRANSFER-CODING-UNKNOWN": 1,
     "HTTP-VERSION-MAJOR": 8,
     "HTTP-REQUEST-TARGET-INVALID": 22,
-    "HTTP-TARGET-USERINFO": 5,
-    "HTTP-CLIENT-CLOSE-HONORED": 1
+    "HTTP-TARGET-USERINFO": 5
   },
   "recommendation_scenarios": {
     "HTTP-1.0-BODY-CONTENT-LENGTH": [
@@ -2443,13 +2442,9 @@
     "HTTP-1.0-POST-CONTENT-LENGTH": [
       "http10/post-body-without-content-length"
     ],
-    "HTTP-CLIENT-CLOSE-HONORED": [
-      "generated/20261202/447"
-    ],
     "HTTP-LINGERING-CLOSE": [
-      "connection/close-uppercase-sequential",
-      "connection/close-then-sequential",
-      "connection/error-with-unread-octets"
+      "connection/error-with-unread-octets",
+      "generated/20261202/244"
     ],
     "HTTP-PERSISTENT-CONNECTIONS": [
       "connection/rejected-then-get",
@@ -3338,8 +3333,7 @@
     "recommended": {
       "HTTP-1.0-BODY-CONTENT-LENGTH": 1,
       "HTTP-1.0-POST-CONTENT-LENGTH": 1,
-      "HTTP-CLIENT-CLOSE-HONORED": 1,
-      "HTTP-LINGERING-CLOSE": 3,
+      "HTTP-LINGERING-CLOSE": 2,
       "HTTP-PERSISTENT-CONNECTIONS": 2,
       "HTTP-REQUEST-TARGET-INVALID": 22,
       "HTTP-RESPONSE-CONTENT-TYPE": 403,
