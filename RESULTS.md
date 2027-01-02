@@ -10,7 +10,7 @@ and GitHub Pages site of the "Conformance results" workflow;
 | puma | 8.2.1 | 106 / 164 (65%) | **fail** (52/88) | **fail** (41/57) | **fail** (13/19) | 1686 | 6 |
 | falcon | 0.58.0 | 99 / 164 (60%) | **fail** (49/88) | **fail** (37/57) | **fail** (13/19) | 1686 | 6 |
 | pitchfork | 0.19.1 | 101 / 164 (62%) | **fail** (48/88) | **fail** (41/57) | **fail** (12/19) | 1686 | 6 |
-| raptor | 0.29.4 | 153 / 164 (93%) | **fail** (80/88) | **fail** (56/57) | **fail** (17/19) | 1686 | 6 |
+| raptor | 0.29.6 | 163 / 164 (99%) | pass (88/88) | pass (57/57) | **fail** (18/19) | 1686 | 6 |
 | node | 26.15.1 (llhttp 9.5.0) | 77 / 107 (72%) | **fail** (62/88) | n/a | **fail** (15/19) | 1686 | 339 |
 | go | 1.27.5 | 80 / 107 (75%) | **fail** (67/88) | n/a | **fail** (13/19) | 1686 | 339 |
 | hyper | 1.13.1 (httparse 1.10.1) | 82 / 107 (77%) | **fail** (67/88) | n/a | **fail** (15/19) | 1686 | 339 |
@@ -22,7 +22,7 @@ and GitHub Pages site of the "Conformance results" workflow;
 | Requirement | Category | puma | falcon | pitchfork | raptor | node | go | hyper | nginx | verilith |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | [`HTTP-1.0-CLOSE`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9112.md#93-persistence) | HTTP | 1 | 17 | 7 | 0 | 2 | 0 | 0 | 0 | 0 |
-| [`HTTP-1.0-FULL-MESSAGE-FORMAT`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc1945.md#41-message-types) | HTTP | 13 | 12 | 35 | 17 | 0 | 0 | 0 | 0 | 0 |
+| [`HTTP-1.0-FULL-MESSAGE-FORMAT`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc1945.md#41-message-types) | HTTP | 13 | 12 | 35 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [`HTTP-1.0-KEEP-ALIVE-LENGTH`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9112.md#93-persistence) | HTTP | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [`HTTP-1.0-RESPONSE-EMPTY-CONTENT-LENGTH`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc1945.md#72-entity-body) | HTTP | 7 | 0 | 16 | 0 | 16 | 1 | 0 | 0 | 0 |
 | [`HTTP-1.0-STATUS-LINE-FORMAT`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc1945.md#61-status-line) | HTTP | 1 | 0 | 6 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -31,30 +31,30 @@ and GitHub Pages site of the "Conformance results" workflow;
 | [`HTTP-CHUNK-EXT-IGNORED`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9112.md#711-chunk-extensions) | HTTP | 0 | 13 | 10 | 0 | 1 | 1 | 0 | 9 | 0 |
 | [`HTTP-CHUNK-SIZE-OVERFLOW`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9112.md#71-chunked-transfer-coding) | HTTP | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [`HTTP-CHUNKED-MALFORMED`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9112.md#71-chunked-transfer-coding) | HTTP | 1 | 48 | 11 | 0 | 2 | 43 | 43 | 36 | 0 |
-| [`HTTP-CLOSE-AFTER-CLOSE-SENT`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9112.md#96-tear-down) | HTTP | 8 | 1 | 26 | 6 | 14 | 3 | 0 | 1 | 0 |
+| [`HTTP-CLOSE-AFTER-CLOSE-SENT`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9112.md#96-tear-down) | HTTP | 8 | 1 | 26 | 0 | 14 | 3 | 0 | 1 | 0 |
 | [`HTTP-CONNECT-REJECT-CLOSE`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9931.md#8-requirements-for-http-connect) | HTTP | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 23 |
 | [`HTTP-CONNECT-RESPONSE`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#936-connect) | HTTP | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 29 |
 | [`HTTP-CONNECTION-CLOSE`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9112.md#96-tear-down) | HTTP | 2 | 24 | 10 | 0 | 2 | 0 | 0 | 0 | 0 |
 | [`HTTP-CONNECTION-NO-CARRYOVER`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#33-connections-clients-and-servers) | HTTP | 0 | 0 | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [`HTTP-CONTENT-LENGTH-REPEATED`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#86-content-length) | HTTP | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
 | [`HTTP-DATE-ORIGIN`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#661-date) | HTTP | 1 | 1323 | 368 | 0 | 446 | 240 | 1 | 1 | 0 |
-| [`HTTP-EXPECT-CONTINUE`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#1011-expect) | HTTP | 7 | 8 | 10 | 3 | 0 | 0 | 1 | 2 | 1 |
+| [`HTTP-EXPECT-CONTINUE`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#1011-expect) | HTTP | 7 | 8 | 10 | 0 | 0 | 0 | 1 | 2 | 1 |
 | [`HTTP-FIELDS-TOO-LARGE`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#54-field-limits) | HTTP | 0 | 5 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
 | [`HTTP-FRAMING-ERROR-CLOSE`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9112.md#63-message-body-length) | HTTP | 0 | 48 | 0 | 0 | 0 | 0 | 4 | 0 | 0 |
 | [`HTTP-HEAD-CONTENT-LENGTH`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#86-content-length) | HTTP | 1 | 12 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [`HTTP-HEAD-NO-CONTENT`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#932-head) | HTTP | 9 | 10 | 123 | 6 | 0 | 4 | 0 | 0 | 4 |
+| [`HTTP-HEAD-NO-CONTENT`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#932-head) | HTTP | 9 | 10 | 123 | 0 | 0 | 4 | 0 | 0 | 4 |
 | [`HTTP-HOST-DUPLICATE`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9112.md#32-request-target) | HTTP | 0 | 0 | 7 | 0 | 7 | 0 | 7 | 0 | 0 |
 | [`HTTP-HOST-INVALID`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9112.md#32-request-target) | HTTP | 2 | 43 | 39 | 0 | 39 | 33 | 39 | 4 | 39 |
 | [`HTTP-HOST-MISSING`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9112.md#32-request-target) | HTTP | 0 | 7 | 6 | 0 | 0 | 0 | 7 | 0 | 0 |
 | [`HTTP-LINE-TERMINATOR`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9112.md#22-message-parsing) | HTTP | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [`HTTP-LIST-EMPTY-ELEMENTS`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#5612-recipient-requirements) | HTTP | 5 | 0 | 2 | 0 | 4 | 7 | 2 | 8 | 0 |
 | [`HTTP-METHOD-SPECIFIC-TARGET-FORMS`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#71-determining-the-target-resource) | HTTP | 1 | 2 | 2 | 0 | 2 | 3 | 3 | 0 | 3 |
-| [`HTTP-NO-1XX-TO-1.0`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#152-informational-1xx) | HTTP | 30 | 17 | 31 | 18 | 0 | 0 | 0 | 0 | 0 |
+| [`HTTP-NO-1XX-TO-1.0`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#152-informational-1xx) | HTTP | 30 | 17 | 31 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [`HTTP-NO-CHUNKED-TO-1.0`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9112.md#61-transfer-encoding) | HTTP | 34 | 0 | 34 | 0 | 6 | 0 | 0 | 6 | 0 |
 | [`HTTP-NO-CONTENT-STATUS`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9112.md#63-message-body-length) | HTTP | 47 | 54 | 64 | 0 | 14 | 3 | 2 | 9 | 0 |
 | [`HTTP-OBS-FOLD`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9112.md#52-obsolete-line-folding) | HTTP | 0 | 0 | 1 | 0 | 0 | 2 | 0 | 0 | 0 |
 | [`HTTP-OCTET-PARSING`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9112.md#22-message-parsing) | HTTP | 3 | 95 | 7 | 0 | 0 | 0 | 0 | 69 | 0 |
-| [`HTTP-PIPELINE-ORDER`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9112.md#932-pipelining) | HTTP | 43 | 13 | 24 | 12 | 22 | 5 | 5 | 15 | 0 |
+| [`HTTP-PIPELINE-ORDER`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9112.md#932-pipelining) | HTTP | 43 | 13 | 24 | 0 | 22 | 5 | 5 | 15 | 0 |
 | [`HTTP-READ-BODY-OR-CLOSE`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9112.md#93-persistence) | HTTP | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [`HTTP-RESPONSE-205-NO-CONTENT`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#1536-205-reset-content) | HTTP | 13 | 5 | 18 | 0 | 2 | 2 | 2 | 2 | 2 |
 | [`HTTP-RESPONSE-206-FIELDS`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#1537-206-partial-content) | HTTP | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -66,8 +66,8 @@ and GitHub Pages site of the "Conformance results" workflow;
 | [`HTTP-RESPONSE-HOP-FIELD-LISTED`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#761-connection) | HTTP | 0 | 0 | 38 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [`HTTP-RESPONSE-LIST-NO-EMPTY-ELEMENT`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#5611-sender-requirements) | HTTP | 4 | 0 | 4 | 0 | 1 | 0 | 1 | 1 | 0 |
 | [`HTTP-RESPONSE-NO-CONTENT-LENGTH-WITH-TE`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9112.md#62-content-length) | HTTP | 18 | 0 | 33 | 0 | 8 | 0 | 0 | 9 | 0 |
-| [`HTTP-RESPONSE-STATUS-RANGE`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#15-status-codes) | HTTP | 23 | 28 | 28 | 34 | 4 | 4 | 0 | 3 | 0 |
-| [`HTTP-RESPONSE-SYNTAX`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#22-requirements-notation) | HTTP | 54 | 38 | 123 | 34 | 10 | 2 | 7 | 24 | 0 |
+| [`HTTP-RESPONSE-STATUS-RANGE`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#15-status-codes) | HTTP | 23 | 28 | 28 | 0 | 4 | 4 | 0 | 3 | 0 |
+| [`HTTP-RESPONSE-SYNTAX`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#22-requirements-notation) | HTTP | 54 | 38 | 123 | 0 | 10 | 2 | 7 | 24 | 0 |
 | [`HTTP-RESPONSE-TE-NEGOTIATED`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#1014-te) | HTTP | 12 | 0 | 12 | 0 | 3 | 1 | 1 | 3 | 0 |
 | [`HTTP-RESPONSE-TRANSFER-CODING-FINAL`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9112.md#61-transfer-encoding) | HTTP | 12 | 0 | 0 | 0 | 4 | 0 | 0 | 6 | 0 |
 | [`HTTP-RESPONSE-VERSION-CONFORMANT`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#62-control-data) | HTTP | 6 | 2 | 8 | 0 | 3 | 0 | 3 | 3 | 0 |
@@ -82,7 +82,7 @@ and GitHub Pages site of the "Conformance results" workflow;
 | [`HTTP-UPGRADE-ONLY-OFFERED`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#78-upgrade) | HTTP | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [`HTTP-URI-EMPTY-HOST`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#421-http-uri-scheme) | HTTP | 7 | 6 | 0 | 0 | 7 | 7 | 5 | 0 | 7 |
 | [`HTTP-VERSION-SYNTAX`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9112.md#23-http-version) | HTTP | 0 | 1 | 6 | 0 | 0 | 0 | 0 | 3 | 0 |
-| [`RACK-APP-INVOKED-ONCE`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/rack/SPEC.md#the-application) | Rack | 14 | 36 | 81 | 1 | n/a | n/a | n/a | n/a | n/a |
+| [`RACK-APP-INVOKED-ONCE`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/rack/SPEC.md#the-application) | Rack | 14 | 36 | 81 | 0 | n/a | n/a | n/a | n/a | n/a |
 | [`RACK-BODY-CLOSED`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/rack/SPEC.md#the-body) | Rack | 0 | 10 | 16 | 0 | n/a | n/a | n/a | n/a | n/a |
 | [`RACK-BODY-TO-PATH`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/rack/SPEC.md#the-body) | Rack | 1 | 0 | 11 | 0 | n/a | n/a | n/a | n/a | n/a |
 | [`RACK-EARLY-HINTS-PAYLOAD`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/rack/SPEC.md#early-hints) | Rack | 11 | 0 | 0 | 0 | n/a | n/a | n/a | n/a | n/a |
@@ -109,7 +109,7 @@ and GitHub Pages site of the "Conformance results" workflow;
 | [`RACK-STREAMING-BODY-CALL`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/rack/SPEC.md#streaming-body) | Rack | 0 | 10 | 0 | 0 | n/a | n/a | n/a | n/a | n/a |
 | [`RACK-STREAMING-BODY-WRITE`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/rack/SPEC.md#streaming-body) | Rack | 1 | 0 | 11 | 0 | n/a | n/a | n/a | n/a | n/a |
 | [`RACK-URL-SCHEME`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/rack/SPEC.md#rackurl_scheme) | Rack | 0 | 8 | 0 | 0 | n/a | n/a | n/a | n/a | n/a |
-| [`SEC-BODY-ERROR-NOT-COMPLETED`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/security.md#sec-body-error-not-completed) | Security policy | 20 | 13 | 26 | 3 | 0 | 0 | 0 | 0 | 0 |
+| [`SEC-BODY-ERROR-NOT-COMPLETED`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/security.md#sec-body-error-not-completed) | Security policy | 20 | 13 | 26 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [`SEC-FIELD-LINE-SYNTAX`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/security.md#sec-field-line-syntax) | Security policy | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 7 | 0 |
 | [`SEC-FIELD-NAME-UNDERSCORE`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/security.md#sec-field-name-underscore) | Security policy | 0 | 8 | 0 | 0 | 16 | 16 | 16 | 0 | 5 |
 | [`SEC-FIELD-VALUE-CONTROL`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/security.md#sec-field-value-control) | Security policy | 3 | 14 | 0 | 0 | 0 | 0 | 0 | 8 | 0 |
@@ -141,22 +141,22 @@ These are "should"-level requirements. They do not affect a server's result.
 | [`HTTP-COMPRESSION-CODING-PARAMS`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9112.md#72-transfer-codings-for-compression) | 0 | 2 | 2 | 0 | 2 | 0 | 2 | 0 | 0 |
 | [`HTTP-CONNECTION-CLOSE-ANNOUNCED`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9112.md#96-tear-down) | 0 | 21 | 1 | 0 | 3 | 2 | 4 | 2 | 0 |
 | [`HTTP-DATE-ACCURATE`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#661-date) | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [`HTTP-ERROR-RESPONSE-EXPLANATION`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#155-client-error-4xx) | 528 | 0 | 374 | 557 | 405 | 10 | 282 | 0 | 0 |
+| [`HTTP-ERROR-RESPONSE-EXPLANATION`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#155-client-error-4xx) | 528 | 0 | 374 | 584 | 405 | 10 | 282 | 0 | 0 |
 | [`HTTP-HEAD-SAME-FIELDS`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#932-head) | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | [`HTTP-LEADING-EMPTY-LINE`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9112.md#22-message-parsing) | 2 | 2 | 2 | 2 | 0 | 0 | 0 | 0 | 0 |
-| [`HTTP-LINGERING-CLOSE`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc1945.md#94-client-error-4xx) | 1 | 1 | 0 | 1 | 1 | 2 | 0 | 0 | 3 |
+| [`HTTP-LINGERING-CLOSE`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc1945.md#94-client-error-4xx) | 2 | 1 | 0 | 1 | 1 | 2 | 0 | 0 | 1 |
 | [`HTTP-MALFORMED-CLOSE`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9112.md#22-message-parsing) | 93 | 29 | 4 | 0 | 0 | 36 | 37 | 27 | 0 |
 | [`HTTP-METHOD-NOT-IMPLEMENTED`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#91-overview) | 9 | 9 | 8 | 1 | 0 | 0 | 0 | 0 | 0 |
-| [`HTTP-PERSISTENT-CONNECTIONS`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9112.md#93-persistence) | 29 | 30 | 133 | 50 | 7 | 5 | 15 | 2 | 2 |
+| [`HTTP-PERSISTENT-CONNECTIONS`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9112.md#93-persistence) | 29 | 30 | 133 | 62 | 7 | 5 | 15 | 2 | 2 |
 | [`HTTP-REQUEST-LINE-8000`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#41-uri-references) | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
-| [`HTTP-REQUEST-TARGET-INVALID`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9112.md#32-request-target) | 18 | 30 | 12 | 7 | 20 | 12 | 22 | 10 | 22 |
+| [`HTTP-REQUEST-TARGET-INVALID`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9112.md#32-request-target) | 18 | 30 | 12 | 0 | 20 | 12 | 22 | 10 | 22 |
 | [`HTTP-RESPONSE-206-IF-RANGE`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#1537-206-partial-content) | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 |
 | [`HTTP-RESPONSE-COMMON-FORM`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#563-whitespace) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
 | [`HTTP-RESPONSE-CONTENT-LENGTH-KNOWN`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#86-content-length) | 0 | 0 | 79 | 0 | 121 | 8 | 0 | 0 | 0 |
 | [`HTTP-RESPONSE-CONTENT-TYPE`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#83-content-type) | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 403 |
 | [`HTTP-RESPONSE-LENGTH-DELIMITED`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9112.md#63-message-body-length) | 25 | 0 | 304 | 20 | 307 | 224 | 0 | 2 | 0 |
 | [`HTTP-RESPONSE-OPTIONS-ALLOW`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#937-options) | 0 | 0 | 0 | 0 | 0 | 4 | 0 | 0 | 0 |
-| [`HTTP-RESPONSE-VERSION`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#62-control-data) | 223 | 0 | 0 | 228 | 0 | 122 | 120 | 0 | 0 |
+| [`HTTP-RESPONSE-VERSION`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#62-control-data) | 223 | 0 | 0 | 239 | 0 | 122 | 120 | 0 | 0 |
 | [`HTTP-TARGET-USERINFO`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#424-deprecation-of-userinfo-in-https-uris) | 5 | 5 | 4 | 0 | 5 | 5 | 5 | 0 | 5 |
 | [`HTTP-TRANSFER-CODING-UNKNOWN`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9112.md#61-transfer-encoding) | 1 | 1 | 1 | 0 | 1 | 0 | 1 | 0 | 1 |
 | [`HTTP-VERSION-MAJOR`](https://github.com/nateberkopec/rack-proof/blob/e676d500a6571b759aa7ff3e8b7bc8b016b50aa2/docs/http/rfc9110.md#1566-505-http-version-not-supported) | 0 | 1 | 0 | 0 | 4 | 0 | 8 | 4 | 8 |

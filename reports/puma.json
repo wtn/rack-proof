@@ -7474,7 +7474,7 @@
           "source": "Rack Proof Security Policy (provisional) §21; cf. RFC 9112 §6.3; Rack SPEC (rack 3.2.9), rack.response_finished",
           "message": "the content is not the start of what the body produced before it raised",
           "expected": "\"partial content\"",
-          "observed": "\"partial contentHTTP/1.1 500 Internal Server Error\\r\\ndate: Fri, 01 Jan 2027 06:31:44 GMT\\r\\ncontent-length: 0\\r\\n\\r\\n\""
+          "observed": "\"partial contentHTTP/1.1 500 Internal Server Error\\r\\ndate: Sat, 02 Jan 2027 13:46:44 GMT\\r\\ncontent-length: 0\\r\\n\\r\\n\""
         }
       ]
     },
@@ -7557,7 +7557,7 @@
           "source": "Rack Proof Security Policy (provisional) §21; cf. RFC 9112 §6.3; Rack SPEC (rack 3.2.9), rack.response_finished",
           "message": "the content is not the start of what the body produced before it raised",
           "expected": "\"partial content\"",
-          "observed": "\"partial contentHTTP/1.1 500 Internal Server Error\\r\\ndate: Fri, 01 Jan 2027 06:31:44 GMT\\r\\nconnection: close\\r\\ncontent-length: 0\\r\\n\\r\\n\""
+          "observed": "\"partial contentHTTP/1.1 500 Internal Server Error\\r\\ndate: Sat, 02 Jan 2027 13:46:44 GMT\\r\\nconnection: close\\r\\ncontent-length: 0\\r\\n\\r\\n\""
         }
       ]
     },
@@ -7658,7 +7658,7 @@
           "source": "Rack Proof Security Policy (provisional) §21; cf. RFC 9112 §6.3; Rack SPEC (rack 3.2.9), rack.response_finished",
           "message": "the content is not the start of what the body produced before it raised",
           "expected": "\"partial content\"",
-          "observed": "\"partial contentHTTP/1.1 500 Internal Server Error\\r\\ndate: Fri, 01 Jan 2027 06:31:44 GMT\\r\\ncontent-length: 0\\r\\n\\r\\n\""
+          "observed": "\"partial contentHTTP/1.1 500 Internal Server Error\\r\\ndate: Sat, 02 Jan 2027 13:46:44 GMT\\r\\ncontent-length: 0\\r\\n\\r\\n\""
         }
       ]
     },
@@ -7769,7 +7769,7 @@
           "source": "Rack Proof Security Policy (provisional) §21; cf. RFC 9112 §6.3; Rack SPEC (rack 3.2.9), rack.response_finished",
           "message": "the content is not the start of what the body produced before it raised",
           "expected": "\"partial content\"",
-          "observed": "\"partial contentHTTP/1.0 500 Internal Server Error\\r\\ndate: Fri, 01 Jan 2027 06:31:44 GMT\\r\\ncontent-length: 0\\r\\n\\r\\n\""
+          "observed": "\"partial contentHTTP/1.0 500 Internal Server Error\\r\\ndate: Sat, 02 Jan 2027 13:46:44 GMT\\r\\ncontent-length: 0\\r\\n\\r\\n\""
         }
       ]
     },
@@ -7806,7 +7806,7 @@
           "source": "Rack Proof Security Policy (provisional) §21; cf. RFC 9112 §6.3; Rack SPEC (rack 3.2.9), rack.response_finished",
           "message": "the content is not the start of what the body produced before it raised",
           "expected": "\"partial content\"",
-          "observed": "\"partial contentHTTP/1.0 500 Internal Server Error\\r\\ndate: Fri, 01 Jan 2027 06:31:44 GMT\\r\\ncontent-length: 0\\r\\n\\r\\n\""
+          "observed": "\"partial contentHTTP/1.0 500 Internal Server Error\\r\\ndate: Sat, 02 Jan 2027 13:46:44 GMT\\r\\ncontent-length: 0\\r\\n\\r\\n\""
         }
       ]
     },
@@ -8605,7 +8605,7 @@
           "source": "Rack Proof Security Policy (provisional) §21; cf. RFC 9112 §6.3; Rack SPEC (rack 3.2.9), rack.response_finished",
           "message": "the content is not the start of what the body produced before it raised",
           "expected": "\"partial hijack\"",
-          "observed": "\"partial hijackHTTP/1.1 500 Internal Server Error\\r\\ndate: Fri, 01 Jan 2027 06:31:45 GMT\\r\\ncontent-length: 0\\r\\n\\r\\n\""
+          "observed": "\"partial hijackHTTP/1.1 500 Internal Server Error\\r\\ndate: Sat, 02 Jan 2027 13:46:44 GMT\\r\\ncontent-length: 0\\r\\n\\r\\n\""
         }
       ]
     },
@@ -8642,7 +8642,7 @@
           "source": "Rack Proof Security Policy (provisional) §21; cf. RFC 9112 §6.3; Rack SPEC (rack 3.2.9), rack.response_finished",
           "message": "the content is not the start of what the body produced before it raised",
           "expected": "\"\"",
-          "observed": "\"HTTP/1.1 500 Internal Server Error\\r\\ndate: Fri, 01 Jan 2027 06:31:45 GMT\\r\\ncontent-length: 0\\r\\n\\r\\n\""
+          "observed": "\"HTTP/1.1 500 Internal Server Error\\r\\ndate: Sat, 02 Jan 2027 13:46:44 GMT\\r\\ncontent-length: 0\\r\\n\\r\\n\""
         }
       ]
     },
@@ -16691,7 +16691,7 @@
           "source": "Rack Proof Security Policy (provisional) §21; cf. RFC 9112 §6.3; Rack SPEC (rack 3.2.9), rack.response_finished",
           "message": "the content is not the start of what the body produced before it raised",
           "expected": "\"hello\"",
-          "observed": "\"helloHTTP/1.1 500 Internal Server Error\\r\\ndate: Fri, 01 Jan 2027 06:32:08 GMT\\r\\ncontent-length: 0\\r\\n\\r\\n\""
+          "observed": "\"helloHTTP/1.1 500 Internal Server Error\\r\\ndate: Sat, 02 Jan 2027 13:47:08 GMT\\r\\ncontent-length: 0\\r\\n\\r\\n\""
         }
       ]
     },
@@ -17195,7 +17195,7 @@
           "source": "RFC 9110 §15.3.6",
           "message": "the 205 (Reset Content) response carries content",
           "expected": "no content (zero-length body)",
-          "observed": "HTTP/1.1 500 Internal Server Error\r\ndate: Fri, 01 Jan 2027 0"
+          "observed": "HTTP/1.1 500 Internal Server Error\r\ndate: Sat, 02 Jan 2027 1"
         }
       ]
     },
@@ -21593,7 +21593,7 @@
           "source": "RFC 9110 §15.3.6",
           "message": "the 205 (Reset Content) response carries content",
           "expected": "no content (zero-length body)",
-          "observed": "HTTP/1.1 500 Internal Server Error\r\ndate: Fri, 01 Jan 2027 0"
+          "observed": "HTTP/1.1 500 Internal Server Error\r\ndate: Sat, 02 Jan 2027 1"
         }
       ]
     },
@@ -23721,7 +23721,7 @@
           "source": "Rack Proof Security Policy (provisional) §21; cf. RFC 9112 §6.3; Rack SPEC (rack 3.2.9), rack.response_finished",
           "message": "the content is not the start of what the body produced before it raised",
           "expected": "\"hello\"",
-          "observed": "\"helloHTTP/1.1 500 Internal Server Error\\r\\ndate: Fri, 01 Jan 2027 06:32:23 GMT\\r\\ncontent-length: 0\\r\\n\\r\\n\""
+          "observed": "\"helloHTTP/1.1 500 Internal Server Error\\r\\ndate: Sat, 02 Jan 2027 13:47:23 GMT\\r\\ncontent-length: 0\\r\\n\\r\\n\""
         }
       ]
     },
@@ -24403,7 +24403,7 @@
           "source": "RFC 9110 §15.3.6",
           "message": "the 205 (Reset Content) response carries content",
           "expected": "no content (zero-length body)",
-          "observed": "HTTP/1.1 200 OK\r\ncontent-type: text/plain\r\ndate: Fri, 01 Jan"
+          "observed": "HTTP/1.1 200 OK\r\ncontent-type: text/plain\r\ndate: Sat, 02 Jan"
         },
         {
           "requirement": "RACK-ENV-RACK-PREFIX-RESERVED",
@@ -43447,7 +43447,7 @@
     "HTTP-ERROR-RESPONSE-EXPLANATION": 533,
     "HTTP-RESPONSE-VERSION": 263,
     "HTTP-PERSISTENT-CONNECTIONS": 29,
-    "HTTP-LINGERING-CLOSE": 1,
+    "HTTP-LINGERING-CLOSE": 2,
     "HTTP-1.0-REQUEST-LINE-TOLERANT": 1,
     "HTTP-1.0-POST-CONTENT-LENGTH": 1,
     "HTTP-1.0-BODY-CONTENT-LENGTH": 1,
@@ -44038,7 +44038,8 @@
       "http11/one-leading-empty-line"
     ],
     "HTTP-LINGERING-CLOSE": [
-      "connection/error-with-unread-octets"
+      "connection/error-with-unread-octets",
+      "generated/20261202/373"
     ],
     "HTTP-MALFORMED-CLOSE": [
       "http11/bare-cr-in-request-line",
@@ -44753,7 +44754,7 @@
       "HTTP-DATE-ACCURATE": 2,
       "HTTP-ERROR-RESPONSE-EXPLANATION": 528,
       "HTTP-LEADING-EMPTY-LINE": 2,
-      "HTTP-LINGERING-CLOSE": 1,
+      "HTTP-LINGERING-CLOSE": 2,
       "HTTP-MALFORMED-CLOSE": 93,
       "HTTP-METHOD-NOT-IMPLEMENTED": 9,
       "HTTP-PERSISTENT-CONNECTIONS": 29,
